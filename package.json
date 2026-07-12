@@ -1,0 +1,42 @@
+{
+  "name": "prom-evidence-mcp",
+  "version": "0.1.0",
+  "description": "An evidence-first Prometheus MCP server: every answer an agent gets carries the exact query, timing, and sample coverage behind it, with explicit warnings when the data is too thin to trust.",
+  "author": "Elizabeth Sharon Rose Pammi <elizabethpammi@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "prom-evidence-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "prometheus",
+    "observability",
+    "promql",
+    "agents",
+    "telemetry"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
