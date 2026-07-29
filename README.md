@@ -44,7 +44,7 @@ Every response is JSON with `result` plus an `evidence` object:
 ## Install
 
 ```bash
-git clone https://github.com/sharonpammi/prom-evidence-mcp
+git clone https://github.com/elizabethpammi/prom-evidence-mcp
 cd prom-evidence-mcp
 npm install
 npm run build
